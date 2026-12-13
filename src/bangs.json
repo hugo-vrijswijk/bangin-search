@@ -22,12 +22,6 @@
   ],
   [
     [
-      "/.j"
-    ],
-    "https://slashdot.jp/index2.pl?fhfilter={{{s}}}"
-  ],
-  [
-    [
       "01net"
     ],
     "https://www.01net.com/recherche/recherche.php?searchstring={{{s}}}&chaine=home"
@@ -806,7 +800,7 @@
     [
       "aaa"
     ],
-    "https://careers-calstate.aaa.com/search-results?keywords={{{s}}}"
+    "https://careers.mwg.aaa.com/jobs?keyword={{{s}}}"
   ],
   [
     [
@@ -2251,12 +2245,6 @@
   ],
   [
     [
-      "allexperts"
-    ],
-    "https://www.allexperts.com/web?q={{{s}}}"
-  ],
-  [
-    [
       "alliance"
     ],
     "https://alliancechampions.com/?s={{{s}}}"
@@ -2759,7 +2747,7 @@
     [
       "anag"
     ],
-    "https://new.wordsmith.org/anagram/anagram.cgi?anagram={{{s}}}&t=500&a=n"
+    "https://wordsmith.org/anagram/anagram.cgi?anagram={{{s}}}&t=500&a=n"
   ],
   [
     [
@@ -6471,7 +6459,7 @@
     [
       "bilka"
     ],
-    "https://www.bilka.dk/søg?tekst={{{s}}}"
+    "https://www.bilka.dk/search/?q={{{s}}}"
   ],
   [
     [
@@ -6964,12 +6952,6 @@
   ],
   [
     [
-      "blogtalkradio"
-    ],
-    "https://blogtalkradio.com/search/{{{s}}}"
-  ],
-  [
-    [
       "bloodcat"
     ],
     "https://bloodcat.com/osu/?q={{{s}}}&c=b&s=&m=&g=&l="
@@ -7016,12 +6998,6 @@
       "bluray"
     ],
     "https://www.blu-ray.com/search/?quicksearch=1&quicksearch_country=all&quicksearch_keyword={{{s}}}&section=bluraymovies"
-  ],
-  [
-    [
-      "blx"
-    ],
-    "https://www.blox.pl/html?page=blogPublicSearch&container_search={{{s}}}"
   ],
   [
     [
@@ -8154,6 +8130,13 @@
       "bunware"
     ],
     "https://www.bunnings.com.au/search/products?q={{{s}}}&redirectFrom=Any"
+  ],
+  [
+    [
+      "bunpro",
+      "文プロ"
+    ],
+    "https://bunpro.jp/search?query={{{s}}}"
   ],
   [
     [
@@ -10019,7 +10002,7 @@
     [
       "chs"
     ],
-    "https://chain.so/address/{{{s}}}"
+    "https://sochain.com/search?q={{{s}}}"
   ],
   [
     [
@@ -10499,12 +10482,6 @@
       "clovia.app"
     ],
     "https://nightwear.clovia.com/search/?q={{{s}}}"
-  ],
-  [
-    [
-      "clr"
-    ],
-    "https://clearlinux.org/search?search={{{s}}}"
   ],
   [
     [
@@ -11884,7 +11861,7 @@
       "synf",
       "synonyme"
     ],
-    "https://www.crisco.unicaen.fr/des/synonymes/{{{s}}}"
+    "https://crisco4.unicaen.fr/des/synonymes/{{{s}}}"
   ],
   [
     [
@@ -12135,7 +12112,7 @@
     [
       "csound"
     ],
-    "https://www.csounds.com/manual/html/{{{s}}}.html"
+    "https://csound.com/docs/manual/{{{s}}}.html"
   ],
   [
     [
@@ -12849,7 +12826,7 @@
     [
       "daria"
     ],
-    "https://www.dariawiki.org/wiki/index.php?search={{{s}}}&title=Special:Search&go=Go"
+    "https://dariawiki.miraheze.org/w/index.php?search={{{s}}}&title=Special:Search&go=Go"
   ],
   [
     [
@@ -14589,7 +14566,7 @@
       "dref",
       "pronounce"
     ],
-    "https://dictionary.reference.com/browse/{{{s}}}"
+    "https://www.dictionary.com/browse/{{{s}}}"
   ],
   [
     [
@@ -15233,6 +15210,13 @@
       "dme"
     ],
     "https://eikaiwa.dmm.com/uknow/search/?keyword={{{s}}}"
+  ],
+  [
+    [
+      "dmenu",
+      "goo"
+    ],
+    "https://service.smt.docomo.ne.jp/portal/search/web/result.html?q={{{s}}}"
   ],
   [
     [
@@ -16221,12 +16205,6 @@
   ],
   [
     [
-      "dtag"
-    ],
-    "https://debtags.debian.net/search/?q={{{s}}}"
-  ],
-  [
-    [
       "dtc"
     ],
     "https://danstonchat.com/search.html?search={{{s}}}"
@@ -16770,7 +16748,7 @@
       "ebhk",
       "ehk"
     ],
-    "https://shop.ebay.com.hk/?_nkw={{{s}}}&_sacat=See-All-Categories"
+    "https://www.ebay.com.hk/sch/i.html?_nkw={{{s}}}"
   ],
   [
     [
@@ -16798,18 +16776,11 @@
   ],
   [
     [
-      "ebaykleinanzeigen",
-      "eka"
-    ],
-    "https://www.ebay-kleinanzeigen.de/s-{{{s}}}/k0"
-  ],
-  [
-    [
       "ebaymy",
       "ebmy",
       "emy"
     ],
-    "https://shop.ebay.com.my/?_nkw={{{s}}}&_sacat=See-All-Categories"
+    "https://www.ebay.com.my/sch/i.html?_nkw={{{s}}}"
   ],
   [
     [
@@ -16825,7 +16796,7 @@
       "ebph",
       "eph"
     ],
-    "https://shop.ebay.ph/?_nkw={{{s}}}&_sacat=See-All-Categories"
+    "https://www.ebay.ph/sch/i.html?_nkw={{{s}}}"
   ],
   [
     [
@@ -16833,7 +16804,7 @@
       "ebpl",
       "epl"
     ],
-    "https://shop.ebay.pl/?_nkw={{{s}}}&_sacat=See-All-Categories"
+    "https://www.ebay.pl/sch/i.html?_nkw={{{s}}}"
   ],
   [
     [
@@ -16841,7 +16812,7 @@
       "ebsg",
       "esg"
     ],
-    "https://shop.ebay.com.sg/?_nkw={{{s}}}&_sacat=See-All-Categories"
+    "https://www.ebay.com.sg/sch/i.html?_nkw={{{s}}}"
   ],
   [
     [
@@ -17027,7 +16998,7 @@
     [
       "ecolo"
     ],
-    "https://www.ecolo.be/spip.php?recherche={{{s}}}&page=recherche"
+    "https://ecolo.be/recherche/?recherche={{{s}}}"
   ],
   [
     [
@@ -17399,48 +17370,6 @@
   ],
   [
     [
-      "ekac"
-    ],
-    "https://www.ebay-kleinanzeigen.de/s-aachen/{{{s}}}/k0l1921"
-  ],
-  [
-    [
-      "ekb"
-    ],
-    "https://kleinanzeigen.ebay.de/anzeigen/s-berlin/{{{s}}}/k0l3331"
-  ],
-  [
-    [
-      "ekh"
-    ],
-    "https://www.ebay-kleinanzeigen.de/s-hamburg/{{{s}}}/k0l9409"
-  ],
-  [
-    [
-      "ekhr"
-    ],
-    "https://www.ebay-kleinanzeigen.de/s-hannover/{{{s}}}/k0l3155"
-  ],
-  [
-    [
-      "ekk"
-    ],
-    "https://www.ebay-kleinanzeigen.de/s-koeln/{{{s}}}/k0l945"
-  ],
-  [
-    [
-      "ekl"
-    ],
-    "https://www.ebay-kleinanzeigen.de/s-leipzig/{{{s}}}/k0l4233"
-  ],
-  [
-    [
-      "ekm"
-    ],
-    "https://www.ebay-kleinanzeigen.de/s-muenchen/{{{s}}}/k0l6411"
-  ],
-  [
-    [
       "ekspress"
     ],
     "https://ekspress.delfi.ee/otsing/?query={{{s}}}"
@@ -17628,7 +17557,7 @@
     [
       "elix"
     ],
-    "https://www.elix-lsf.fr/spip.php?page=recherche_definitions&recherche={{{s}}}&lang=fr"
+    "https://dico.elix-lsf.fr/dictionnaire/{{{s}}}"
   ],
   [
     [
@@ -17726,7 +17655,7 @@
     [
       "em"
     ],
-    "https://motors.shop.ebay.com/eBay-Motors-/6000/i.html?_nkw={{{s}}}&_trksid=p2050885.m570.l1313&_rdc=1"
+    "https://www.ebay.com/sch/6000/i.html?_nkw={{{s}}}"
   ],
   [
     [
@@ -18050,7 +17979,7 @@
     [
       "energystar"
     ],
-    "https://essearch.energystar.gov/search?query={{{s}}}&affiliate=www.energystar.gov"
+    "https://search.energystar.gov/search?query={{{s}}}&affiliate=www.energystar.gov"
   ],
   [
     [
@@ -18776,15 +18705,10 @@
   ],
   [
     [
-      "esv"
-    ],
-    "https://www.esv.org/search/?q={{{s}}}"
-  ],
-  [
-    [
+      "esv",
       "esvonline"
     ],
-    "https://www.esvonline.org/search/{{{s}}}/"
+    "https://www.esv.org/search/?q={{{s}}}"
   ],
   [
     [
@@ -19109,12 +19033,6 @@
       "evesearch"
     ],
     "https://eve-search.com/search/{{{s}}}"
-  ],
-  [
-    [
-      "evesta"
-    ],
-    "https://www.evesta.jp/lyric/search2.php?ct=1&go=検索&a=&ca=0&l=&cl=0&k=&t={{{s}}}"
   ],
   [
     [
@@ -20791,7 +20709,7 @@
     [
       "flask"
     ],
-    "https://flask.pocoo.org/search/?q={{{s}}}"
+    "https://flask.palletsprojects.com/en/stable/search/?q={{{s}}}"
   ],
   [
     [
@@ -22378,12 +22296,6 @@
   ],
   [
     [
-      "gamerankings"
-    ],
-    "https://www.gamerankings.com/browse.html?search={{{s}}}"
-  ],
-  [
-    [
       "gamergen"
     ],
     "https://www.gamergen.com/s/{{{s}}}"
@@ -22498,12 +22410,6 @@
       "gar"
     ],
     "https://www.google.com.ar/search?q={{{s}}}&meta=&aq=f&aqi=g10&aql=&gs_rfai="
-  ],
-  [
-    [
-      "garbarino"
-    ],
-    "https://www.garbarino.com/productos?q={{{s}}}"
   ],
   [
     [
@@ -24533,18 +24439,6 @@
   ],
   [
     [
-      "gode"
-    ],
-    "https://dictionary.goo.ne.jp/word/en/{{{s}}}/"
-  ],
-  [
-    [
-      "godj"
-    ],
-    "https://dictionary.goo.ne.jp/srch/jn/{{{s}}}/m1u/"
-  ],
-  [
-    [
       "godoc"
     ],
     "https://godoc.org/?q={{{s}}}"
@@ -24567,12 +24461,6 @@
       "godotqa"
     ],
     "https://godotengine.org/qa/search?q={{{s}}}"
-  ],
-  [
-    [
-      "gods"
-    ],
-    "https://dictionary.goo.ne.jp/thsrs/3913/meaning/m1u/{{{s}}}/"
   ],
   [
     [
@@ -24687,12 +24575,6 @@
   ],
   [
     [
-      "goo"
-    ],
-    "https://search.goo.ne.jp/web.jsp?MT={{{s}}}&IE=UTF-8&OE=UTF-8"
-  ],
-  [
-    [
       "good"
     ],
     "https://m.banggood.com/search/{{{s}}}.html"
@@ -24790,18 +24672,6 @@
   ],
   [
     [
-      "gooj"
-    ],
-    "https://dictionary.goo.ne.jp/srch/all/{{{s}}}/m0u/"
-  ],
-  [
-    [
-      "gookokugo"
-    ],
-    "https://dictionary.goo.ne.jp/srch/jn/{{{s}}}/m0u/"
-  ],
-  [
-    [
       "goood"
     ],
     "https://thegooodshop.com/?s={{{s}}}&post_type=product"
@@ -24852,7 +24722,7 @@
     [
       "gossip"
     ],
-    "https://www.numbergossip.com/?number={{{s}}}"
+    "https://numbergossip.com/?number={{{s}}}"
   ],
   [
     [
@@ -26743,6 +26613,12 @@
   ],
   [
     [
+      "gweb"
+    ],
+    "https://www.google.com/search?udm=web&q={{{s}}}"
+  ],
+  [
+    [
       "gweek"
     ],
     "https://www.google.com/search?q={{{s}}}&tbs=qdr:w"
@@ -27377,6 +27253,13 @@
       "heb"
     ],
     "https://www.heb.com/search/?q={{{s}}}"
+  ],
+  [
+    [
+      "hebban",
+      "hbn"
+    ],
+    "https://www.hebban.nl/zoeken?q={{{s}}}"
   ],
   [
     [
@@ -28697,7 +28580,7 @@
     [
       "hypestat"
     ],
-    "https://www.{{{s}}}.hypestat.com/"
+    "https://hypestat.com/info/{{{s}}}"
   ],
   [
     [
@@ -30423,6 +30306,12 @@
   ],
   [
     [
+      "isbnnl"
+    ],
+    "https://metadata.isbn.nl/search.html?search={{{s}}}"
+  ],
+  [
+    [
       "isbnnu"
     ],
     "https://isbn.nu/{{{s}}}"
@@ -30596,6 +30485,14 @@
       "itella"
     ],
     "https://www.itella.fi/itemtracking/itella/search_by_shipment_id?ShipmentId={{{s}}}"
+  ],
+  [
+    [
+      "itemfix",
+      "liveleak",
+      "ll"
+    ],
+    "https://www.itemfix.com/list?q={{{s}}}"
   ],
   [
     [
@@ -31283,7 +31180,7 @@
     [
       "jj"
     ],
-    "https://jinja.pocoo.org/docs/2.10/search/?q={{{s}}}"
+    "https://jinja.palletsprojects.com/en/stable/search/?q={{{s}}}"
   ],
   [
     [
@@ -31465,7 +31362,8 @@
   ],
   [
     [
-      "jpd"
+      "jpd",
+      "japandict"
     ],
     "https://www.japandict.com/?s={{{s}}}"
   ],
@@ -31564,7 +31462,7 @@
     [
       "jrs"
     ],
-    "https://jrsbelgium.org/spip.php?page=recherche&recherche={{{s}}}"
+    "https://jrsbelgium.org/?s={{{s}}}"
   ],
   [
     [
@@ -31698,12 +31596,6 @@
       "juno"
     ],
     "https://www.juno.co.uk/search/?q[all][]={{{s}}}"
-  ],
-  [
-    [
-      "junodl"
-    ],
-    "https://www.junodownload.com/search/?q[all][0]={{{s}}}"
   ],
   [
     [
@@ -31857,9 +31749,21 @@
   ],
   [
     [
+      "kaac"
+    ],
+    "https://www.kleinanzeigen.de/s-aachen/{{{s}}}/k0l1921"
+  ],
+  [
+    [
       "kaartje"
     ],
     "https://www.kaartje2go.nl/zoeken?q={{{s}}}"
+  ],
+  [
+    [
+      "kab"
+    ],
+    "https://www.kleinanzeigen.de/s-berlin/{{{s}}}/k0l3331"
   ],
   [
     [
@@ -31881,15 +31785,33 @@
   ],
   [
     [
+      "kah"
+    ],
+    "https://www.kleinanzeigen.de/s-hamburg/{{{s}}}/k0l9409"
+  ],
+  [
+    [
       "kahoot"
     ],
     "https://create.kahoot.it/search?filter=1&query=science&tags={{{s}}}"
   ],
   [
     [
+      "kahr"
+    ],
+    "https://www.kleinanzeigen.de/s-hannover/{{{s}}}/k0l3155"
+  ],
+  [
+    [
       "kahta"
     ],
     "https://www.kahtahaber.com/search?q={{{s}}}"
+  ],
+  [
+    [
+      "kak"
+    ],
+    "https://www.kleinanzeigen.de/s-koeln/{{{s}}}/k0l945"
   ],
   [
     [
@@ -31908,6 +31830,12 @@
       "kakosepise"
     ],
     "https://kakosepise.com/?s={{{s}}}"
+  ],
+  [
+    [
+      "kal"
+    ],
+    "https://www.kleinanzeigen.de/s-leipzig/{{{s}}}/k0l4233"
   ],
   [
     [
@@ -31952,6 +31880,12 @@
       "kamelopedia"
     ],
     "https://kamelopedia.mormo.org/index.php?title=Spezial:Suche&search={{{s}}}&button=Senden"
+  ],
+  [
+    [
+      "kamuc"
+    ],
+    "https://www.kleinanzeigen.de/s-muenchen/{{{s}}}/k0l6411"
   ],
   [
     [
@@ -32172,7 +32106,7 @@
     [
       "keel"
     ],
-    "https://kn.eki.ee/?Q={{{s}}}"
+    "https://sonaveeb.ee/search/unif/dlall/dsall/{{{s}}}"
   ],
   [
     [
@@ -32666,9 +32600,10 @@
   ],
   [
     [
-      "klein"
+      "kleinanzeigen",
+      "kad"
     ],
-    "https://www.ebay-kleinanzeigen.de/{{{s}}}/k0"
+    "https://www.kleinanzeigen.de/s-{{{s}}}/k0"
   ],
   [
     [
@@ -32847,7 +32782,7 @@
       "kol",
       "kolw"
     ],
-    "https://kol.coldfront.net/thekolwiki/index.php/Special:Search?search={{{s}}}&go=Go"
+    "https://wiki.kingdomofloathing.com/Special:Search?search={{{s}}}&go=Go"
   ],
   [
     [
@@ -32865,7 +32800,7 @@
     [
       "kolwiki"
     ],
-    "https://kol.coldfront.net/thekolwiki/index.php?title=Special:Search&profile=default&search={{{s}}}&fulltext=Search"
+    "https://wiki.kingdomofloathing.com/index.php?title=Special:Search&profile=default&search={{{s}}}&fulltext=Search"
   ],
   [
     [
@@ -33059,7 +32994,7 @@
     [
       "kprojects"
     ],
-    "https://projects.kde.org/search?q={{{s}}}&all_words=1&projects=1&submit=Submit"
+    "https://invent.kde.org/explore/projects?name={{{s}}}"
   ],
   [
     [
@@ -33601,7 +33536,7 @@
       "lat",
       "whitl"
     ],
-    "https://www.archives.nd.edu/cgi-bin/wordz.pl?keyword={{{s}}}"
+    "https://archives.nd.edu/cgi-bin/wordz.pl?keyword={{{s}}}"
   ],
   [
     [
@@ -34952,13 +34887,6 @@
   ],
   [
     [
-      "liveleak",
-      "ll"
-    ],
-    "https://www.liveleak.com/browse?q={{{s}}}"
-  ],
-  [
-    [
       "livemint"
     ],
     "https://www.livemint.com/Search/Link/Keyword/{{{s}}}"
@@ -35850,7 +35778,7 @@
     [
       "lycos"
     ],
-    "https://search.lycos.com/web?q={{{s}}}"
+    "https://www.lycos.com/search?kw={{{s}}}"
   ],
   [
     [
@@ -35995,20 +35923,6 @@
       "dmg"
     ],
     "https://apps.apple.com/mac/search?term={{{s}}}"
-  ],
-  [
-    [
-      "macbrit",
-      "mm"
-    ],
-    "https://www.macmillandictionary.com/dictionary/british/{{{s}}}"
-  ],
-  [
-    [
-      "macdic",
-      "macmillan"
-    ],
-    "https://www.macmillandictionary.com/dictionary/american/{{{s}}}"
   ],
   [
     [
@@ -36228,12 +36142,6 @@
   ],
   [
     [
-      "makeupalley"
-    ],
-    "https://www.makeupalley.com/search.asp?q={{{s}}}&x=0&y=0"
-  ],
-  [
-    [
       "makeuseof",
       "muo"
     ],
@@ -36347,12 +36255,6 @@
   ],
   [
     [
-      "mangahigh"
-    ],
-    "https://www.mangahigh.com/browse/?q={{{s}}}"
-  ],
-  [
-    [
       "mangarock"
     ],
     "https://mangarock.com/search?q={{{s}}}"
@@ -36380,7 +36282,7 @@
     [
       "mankier"
     ],
-    "https://www.mankier.com/?q={{{s}}}"
+    "https://www.mankier.com/?q=$2&sections=$1"
   ],
   [
     [
@@ -36981,7 +36883,7 @@
       "mbs",
       "mdbs"
     ],
-    "https://mapa.buenosaires.gov.ar/buscador/?dir={{{s}}}"
+    "https://mapa.buenosaires.gob.ar/buscador/?dir={{{s}}}"
   ],
   [
     [
@@ -37022,7 +36924,8 @@
   [
     [
       "mc",
-      "metacritic"
+      "metacritic",
+      "gamerankings"
     ],
     "https://www.metacritic.com/search/{{{s}}}/"
   ],
@@ -37030,7 +36933,7 @@
     [
       "mc-pl"
     ],
-    "https://minecraft-pl.gamepedia.com/index.php?search={{{s}}}&title=Specjalna:Szukaj&go=Przejdź"
+    "https://minewiki.pl/index.php?search={{{s}}}&title=Specjalna:Szukaj&go=Przejdź"
   ],
   [
     [
@@ -37806,7 +37709,7 @@
     [
       "messeinfo"
     ],
-    "https://egliseinfo.catholique.fr/horaires/{{{s}}}"
+    "https://messes.info/horaires/{{{s}}}"
   ],
   [
     [
@@ -38740,7 +38643,7 @@
     [
       "mobythes"
     ],
-    "https://www.moby-thesaurus.org/search?q={{{s}}}"
+    "https://moby-thesaurus.org/search?q={{{s}}}"
   ],
   [
     [
@@ -39596,12 +39499,6 @@
   ],
   [
     [
-      "mua"
-    ],
-    "https://makeupalley.com/search.asp?q={{{s}}}"
-  ],
-  [
-    [
       "mubi"
     ],
     "https://mubi.com/search/results?q={{{s}}}"
@@ -40257,7 +40154,7 @@
     [
       "nasa"
     ],
-    "https://nasasearch.nasa.gov/search?query={{{s}}}&affiliate=nasa&utf8=%E2%9C%93"
+    "https://www.nasa.gov/?search={{{s}}}"
   ],
   [
     [
@@ -40705,7 +40602,7 @@
     [
       "nesdev"
     ],
-    "https://wiki.nesdev.com/w/index.php?title=Special:Search&search={{{s}}}&fulltext=1"
+    "https://www.nesdev.org/w/index.php?title=Special:Search&search={{{s}}}&fulltext=1"
   ],
   [
     [
@@ -42300,13 +42197,6 @@
   ],
   [
     [
-      "ocal",
-      "oca"
-    ],
-    "https://www.openclipart.org/search/?query={{{s}}}"
-  ],
-  [
-    [
       "ocaml"
     ],
     "https://caml.inria.fr/pub/docs/manual-ocaml/libref/{{{s}}}.html"
@@ -42583,7 +42473,7 @@
       "ogjs",
       "oilandgas"
     ],
-    "https://www.oilandgasjobsearch.com/Oil-and-Gas-Jobs/Search/{{{s}}}"
+    "https://energyjobsearch.com/jobs?title={{{s}}}"
   ],
   [
     [
@@ -43143,7 +43033,9 @@
   ],
   [
     [
-      "openclipart"
+      "openclipart",
+      "ocal",
+      "oca"
     ],
     "https://openclipart.org/search/?query={{{s}}}"
   ],
@@ -43767,7 +43659,7 @@
     [
       "ostadium"
     ],
-    "https://ostadium.com/search?q={{{s}}}"
+    "https://www.ostadium.com/search?q={{{s}}}"
   ],
   [
     [
@@ -44198,7 +44090,7 @@
       "p6mod",
       "perlmod6"
     ],
-    "https://modules.perl6.org/search/?q={{{s}}}"
+    "https://raku.land/?q={{{s}}}"
   ],
   [
     [
@@ -44301,7 +44193,7 @@
     [
       "palatinelibrary"
     ],
-    "https://encore.palatinelibrary.org/iii/encore/search?target={{{s}}}"
+    "https://palatinelibrary.bibliocommons.com/v2/search?query={{{s}}}&searchType=smart&searchScope=CCS_PALATINE"
   ],
   [
     [
@@ -46243,18 +46135,6 @@
   ],
   [
     [
-      "pocket"
-    ],
-    "https://app.getpocket.com/search/{{{s}}}"
-  ],
-  [
-    [
-      "pocketexplore"
-    ],
-    "https://www.getpocket.com/explore/{{{s}}}"
-  ],
-  [
-    [
       "pocketgamer"
     ],
     "https://www.pocketgamer.co.uk/latest.asp?srch={{{s}}}"
@@ -46448,7 +46328,7 @@
     [
       "pollin"
     ],
-    "https://www.pollin.de/shop/suchergebnis.html?S_TEXT={{{s}}}"
+    "https://www.pollin.de/search?search={{{s}}}"
   ],
   [
     [
@@ -47976,7 +47856,7 @@
     [
       "qrz"
     ],
-    "https://www.qrz.com/db/?callsign={{{s}}}&cmd=Search"
+    "https://www.qrz.com/db/{{{s}}}"
   ],
   [
     [
@@ -48094,12 +47974,6 @@
       "quickdocs"
     ],
     "https://quickdocs.org/search?q={{{s}}}"
-  ],
-  [
-    [
-      "quirky"
-    ],
-    "https://www.quirky.com/search?query={{{s}}}"
   ],
   [
     [
@@ -50742,7 +50616,7 @@
     [
       "rymgenre"
     ],
-    "https://rateyourmusic.com/search?searchtype=g&searchterm={{{s}}}"
+    "https://rateyourmusic.com/search?searchtype=h&searchterm={{{s}}}"
   ],
   [
     [
@@ -51907,7 +51781,7 @@
     [
       "sechenovclinic"
     ],
-    "https://www.sechenovclinic.ru/search/index.php?q={{{s}}}"
+    "https://sechenovclinic.ru/search/?q={{{s}}}"
   ],
   [
     [
@@ -52158,7 +52032,7 @@
     [
       "seslisozluk"
     ],
-    "https://www.seslisozluk.com/?word={{{s}}}"
+    "https://www.seslisozluk.net/?word={{{s}}}"
   ],
   [
     [
@@ -52684,6 +52558,12 @@
       "similarweb"
     ],
     "https://www.similarweb.com/website/{{{s}}}"
+  ],
+  [
+    [
+      "simkl"
+    ],
+    "https://simkl.com/search/?type=all&q={{{s}}}"
   ],
   [
     [
@@ -53429,7 +53309,7 @@
     [
       "smulweb"
     ],
-    "https://www.smulweb.nl/recepten/{{{s}}}"
+    "https://www.jumbo.com/recepten/zoeken?searchTerms={{{s}}}"
   ],
   [
     [
@@ -53692,12 +53572,6 @@
       "sofifa"
     ],
     "https://sofifa.com/players?keyword={{{s}}}"
-  ],
-  [
-    [
-      "soft32"
-    ],
-    "https://www.soft32.com/search/?k={{{s}}}&submit="
   ],
   [
     [
@@ -54584,7 +54458,7 @@
     [
       "sskj"
     ],
-    "https://bos.zrc-sazu.si/cgi/a03.exe?name=sskj_testa&expression={{{s}}}&hs=1"
+    "https://fran.si/iskanje?FilteredDictionaryIds=130&Query={{{s}}}"
   ],
   [
     [
@@ -55459,7 +55333,7 @@
     [
       "submarino"
     ],
-    "https://www.submarino.com.br/busca?conteudo={{{s}}}"
+    "https://www.americanas.com.br/s?q={{{s}}}"
   ],
   [
     [
@@ -56581,7 +56455,7 @@
     [
       "tcl"
     ],
-    "https://wiki.tcl.tk/_/search?S={{{s}}}&_charset_=UTF-8"
+    "https://wiki.tcl-lang.org/search?Q={{{s}}}"
   ],
   [
     [
@@ -58791,7 +58665,7 @@
     [
       "trome"
     ],
-    "https://trome.pe/buscar/?query={{{s}}}"
+    "https://trome.com/buscar/{{{s}}}/todas/descendiente/"
   ],
   [
     [
@@ -59272,7 +59146,7 @@
     [
       "tvi"
     ],
-    "https://www.tvi24.iol.pt/pesquisa/{{{s}}}"
+    "https://tvi.iol.pt/noticias/search?pagina=1&pesquisa={{{s}}}"
   ],
   [
     [
@@ -59315,12 +59189,6 @@
       "tvspielfilm"
     ],
     "https://www.tvspielfilm.de/suche/?q={{{s}}}"
-  ],
-  [
-    [
-      "tvst"
-    ],
-    "https://www.tvshowtime.com/en/search?q={{{s}}}"
   ],
   [
     [
@@ -59695,10 +59563,11 @@
   ],
   [
     [
+      "ubuntudiscourse",
       "ubuntuforums",
       "ubuntuf"
     ],
-    "https://ubuntuforums.org/search.php?do=process&query={{{s}}}"
+    "https://discourse.ubuntu.com/search?q={{{s}}}"
   ],
   [
     [
@@ -59915,12 +59784,6 @@
       "uh"
     ],
     "https://www.uhasselt.be/google-search?q={{{s}}}"
-  ],
-  [
-    [
-      "uiba"
-    ],
-    "https://uiba.co/?s={{{s}}}"
   ],
   [
     [
@@ -62982,12 +62845,6 @@
   ],
   [
     [
-      "wdex"
-    ],
-    "https://es.pokemon.wikia.com/wiki/Especial:Buscar?query={{{s}}}"
-  ],
-  [
-    [
       "wdg"
     ],
     "https://en.wikipedia.org/w/index.php?title=Special:Search&search={{{s}}}+discography"
@@ -63447,7 +63304,7 @@
     [
       "wfde"
     ],
-    "https://de.warframe.wikia.com/wiki/Spezial:Suche?search={{{s}}}"
+    "https://de.wiki.warframe.com/w/Spezial:Suche?search={{{s}}}"
   ],
   [
     [
@@ -63762,7 +63619,7 @@
     [
       "whitakers"
     ],
-    "https://www.archives.nd.edu/cgi-bin/wordz.pl?english={{{s}}}"
+    "https://archives.nd.edu/cgi-bin/wordz.pl?english={{{s}}}"
   ],
   [
     [
@@ -64654,7 +64511,8 @@
   [
     [
       "wkdx",
-      "wdx"
+      "wdx",
+      "wdex"
     ],
     "https://www.wikidex.net/index.php?title=Especial:Buscar&search={{{s}}}"
   ],
@@ -65414,7 +65272,7 @@
     [
       "wowpedia"
     ],
-    "https://www.wowpedia.org/index.php?title=Special:Search&search={{{s}}}"
+    "https://warcraft.wiki.gg/wiki/Special:Search?search={{{s}}}"
   ],
   [
     [
@@ -66886,7 +66744,7 @@
     [
       "yajp"
     ],
-    "https://auctions.search.yahoo.co.jp/search?p={{{s}}}"
+    "https://auctions.yahoo.co.jp/search/search?p={{{s}}}"
   ],
   [
     [
@@ -67676,7 +67534,7 @@
     [
       "zaragoza"
     ],
-    "https://www.zaragoza.es/ciudad/servicios/buscar_Web?q={{{s}}}"
+    "https://www.zaragoza.es/sede/servicio/buscador/?query={{{s}}}"
   ],
   [
     [
